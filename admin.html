@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Owner Panel | Nadeem Traders</title>
+    <meta name="description" content="Owner-only panel for managing bookings, product details, gallery, logo, and business information." />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <div class="container page-header">
+          <p class="section-label">Owner Panel</p>
+          <h1>Manage bookings, gallery, logo, pricing, and homepage content.</h1>
+          <p>Only the owner can access these controls. Customer-facing pages stay unchanged and public.</p>
+        </div>
+      </header>
+      <main class="container page-content">
+        <section class="page-card" id="accessSection">
+          <h3>Access</h3>
+          <p id="accessHint">Create a password to unlock the dashboard for this browser.</p>
+          <form id="setupForm" class="quote-form hidden">
+            <input id="setupPassword" type="password" placeholder="Create owner password" required />
+            <input id="setupConfirm" type="password" placeholder="Confirm password" required />
+            <button class="btn btn-primary" type="submit">Create Password</button>
+          </form>
+          <form id="loginForm" class="quote-form hidden">
+            <input id="loginPassword" type="password" placeholder="Enter owner password" required />
+            <button class="btn btn-primary" type="submit">Unlock Panel</button>
+          </form>
+        </section>
+
+        <section class="page-card hidden" id="dashboardSection">
+          <div class="cta-strip">
+            <h3>Dashboard</h3>
+            <button class="btn btn-secondary" id="logoutButton" type="button">Log out</button>
+          </div>
+          <div class="admin-grid">
+            <article class="page-card">
+              <h4>Business info</h4>
+              <form id="settingsForm" class="quote-form">
+                <input id="companyPhone" type="tel" placeholder="Phone number" />
+                <input id="companyWhatsapp" type="text" placeholder="WhatsApp number" />
+                <input id="companyAddress" type="text" placeholder="Address" />
+                <input id="companyEmail" type="email" placeholder="Email" />
+                <button class="btn btn-primary" type="submit">Save Contact Info</button>
+              </form>
+            </article>
+
+            <article class="page-card">
+              <h4>Logo</h4>
+              <p>Upload a new logo and it will appear across all pages automatically.</p>
+              <input id="logoInput" type="file" accept="image/*" />
+              <button id="clearLogoButton" class="btn btn-secondary" type="button">Use Default Logo</button>
+              <div id="logoPreview" class="upload-preview-item"></div>
+            </article>
+
+            <article class="page-card">
+              <h4>Homepage banner</h4>
+              <form id="heroForm" class="quote-form">
+                <input id="heroTitleInput" type="text" placeholder="Hero headline" />
+                <textarea id="heroTextInput" rows="3" placeholder="Hero description"></textarea>
+                <input id="heroPrimaryInput" type="text" placeholder="Primary CTA label" />
+                <input id="heroSecondaryInput" type="text" placeholder="Secondary CTA label" />
+                <button class="btn btn-primary" type="submit">Save Home Banner</button>
+              </form>
+            </article>
+
+            <article class="page-card">
+              <h4>Products & pricing</h4>
+              <form id="productsForm" class="quote-form">
+                <div id="productEditorList"></div>
+                <button class="btn btn-primary" type="submit">Save Products</button>
+              </form>
+            </article>
+
+            <article class="page-card">
+              <h4>Gallery manager</h4>
+              <input id="galleryInput" type="file" accept="image/*" />
+              <div id="galleryManagerList" class="upload-preview"></div>
+            </article>
+
+            <article class="page-card">
+              <h4>Bookings</h4>
+              <div id="bookingsList" class="booking-list"></div>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

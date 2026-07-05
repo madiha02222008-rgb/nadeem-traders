@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bgGradient" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#2563eb" />
+    </linearGradient>
+    <linearGradient id="accentGradient" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#60a5fa" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bgGradient)" />
+  <path d="M36 28h56a10 10 0 0 1 10 10v62a10 10 0 0 1-10 10H36a10 10 0 0 1-10-10V38a10 10 0 0 1 10-10Z" fill="rgba(255,255,255,0.08)" stroke="#fff" stroke-width="4" />
+  <path d="M46 44h36" stroke="#fff" stroke-width="8" stroke-linecap="round" />
+  <path d="M46 64h36" stroke="#fff" stroke-width="8" stroke-linecap="round" />
+  <path d="M46 84h36" stroke="#fff" stroke-width="8" stroke-linecap="round" />
+  <path d="M44 42L62 90L86 50" fill="none" stroke="url(#accentGradient)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M68 40v38" fill="none" stroke="url(#accentGradient)" stroke-width="10" stroke-linecap="round" />
+  <circle cx="46" cy="44" r="4" fill="#fff" />
+  <circle cx="82" cy="44" r="4" fill="#fff" />
+</svg>

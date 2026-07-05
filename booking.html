@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Now | Online Storage Consultation & Quotation</title>
+    <meta name="description" content="Book a consultation, request a quotation, and select custom steel storage solutions online with Nadeem Traders." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <div class="topbar"><div class="container topbar-inner"><span>Factory Direct • GST Registered • MSME Certified</span><div class="topbar-actions"><a href="tel:+917830923146">Call Now</a><a href="https://wa.me/917830923146" target="_blank" rel="noreferrer">WhatsApp</a></div></div></div>
+        <div class="container nav-shell"><a class="logo" href="index.html"><img class="logo-image" src="logo.svg" alt="Nadeem Traders logo" /><span>Nadeem Traders</span></a><button class="menu-toggle" type="button" aria-label="Toggle navigation"><span></span><span></span><span></span></button><nav class="site-nav" aria-label="Main navigation"><a href="about.html">About</a><a href="products.html">Products</a><a href="manufacturing.html">Manufacturing</a><a href="gallery.html">Gallery</a><a href="dealers.html">Dealers</a><a href="booking.html">Book Now</a><a href="contact.html">Contact</a></nav></div>
+        <div class="container page-header"><p class="section-label">Online Booking</p><h1>Book your storage consultation and get an instant quote.</h1><p>Choose a product, quantity, customization, and preferred delivery window in minutes.</p></div>
+      </header>
+      <main class="container page-content">
+        <section class="page-card">
+          <h3>Booking Form</h3>
+          <form class="quote-form" id="bookingForm">
+            <input type="text" name="name" placeholder="Your Name" required />
+            <input type="tel" name="phone" placeholder="Phone Number" required />
+            <select name="product" required>
+              <option value="">Select Product</option>
+              <option>Premium Steel Almirah</option>
+              <option>Office Storage Cabinet</option>
+              <option>Steel Locker System</option>
+              <option>Industrial Storage Unit</option>
+            </select>
+            <select name="quantity" required>
+              <option value="">Select Quantity</option>
+              <option value="1 Unit">1 Unit</option>
+              <option value="2 Units">2 Units</option>
+              <option value="5 Units">5 Units</option>
+              <option value="10+ Units">10+ Units</option>
+            </select>
+            <input type="date" name="delivery" required />
+            <input type="text" name="address" placeholder="Delivery Address" required />
+            <textarea name="details" rows="4" placeholder="Customization details, dimensions, and special requirements"></textarea>
+            <button class="btn btn-primary" type="submit">Submit Booking</button>
+            <p id="bookingStatus" class="form-status" aria-live="polite"></p>
+          </form>
+        </section>
+        <section class="page-card">
+          <h3>Instant Quotation</h3>
+          <form class="quote-form" id="quoteForm">
+            <select id="quoteProduct">
+              <option value="Steel Almirah">Steel Almirah</option>
+              <option value="Locker System">Locker System</option>
+              <option value="Office Cabinet">Office Cabinet</option>
+            </select>
+            <select id="quoteQty">
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="5">5</option>
+            </select>
+            <select id="quoteType">
+              <option value="Advance">Advance</option>
+              <option value="Full">Full</option>
+            </select>
+            <button class="btn btn-primary" type="submit">Estimate Price</button>
+            <p id="estimateOutput">Your quote will appear here.</p>
+          </form>
+        </section>
+      </main>
+      <footer class="site-footer"><div class="container footer-grid"><div><a class="logo footer-logo" href="index.html"><img class="logo-image" src="logo.svg" alt="Nadeem Traders logo" /><span>Nadeem Traders</span></a><p>Premium steel storage manufacturing for homes, offices, institutions, and industrial projects.</p></div><div><h3>Quick Links</h3><a href="about.html">About Us</a><a href="products.html">Products</a><a href="gallery.html">Gallery</a><a href="blog.html">Blog</a></div><div><h3>Contact</h3><a href="tel:+917830923146">+91 7830923146</a><a href="https://wa.me/917830923146">WhatsApp Inquiry</a><a href="contact.html">Get Directions</a></div></div></footer>
+    </div>
+    <a class="floating-cta" href="https://wa.me/917830923146" target="_blank" rel="noreferrer">WhatsApp</a>
+    <script src="script.js"></script>
+  </body>
+</html>

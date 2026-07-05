@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/about", "destination": "/about.html" },
+    { "source": "/products", "destination": "/products.html" },
+    { "source": "/manufacturing", "destination": "/manufacturing.html" },
+    { "source": "/gallery", "destination": "/gallery.html" },
+    { "source": "/dealers", "destination": "/dealers.html" },
+    { "source": "/booking", "destination": "/booking.html" },
+    { "source": "/contact", "destination": "/contact.html" },
+    { "source": "/blog", "destination": "/blog.html" },
+    { "source": "/faq", "destination": "/faq.html" },
+    { "source": "/bulk-orders", "destination": "/bulk-orders.html" },
+    { "source": "/privacy-policy", "destination": "/privacy-policy.html" },
+    { "source": "/terms", "destination": "/terms.html" },
+    { "source": "/booking-confirmation", "destination": "/booking-confirmation.html" },
+    { "source": "/admin", "destination": "/admin.html" }
+  ]
+}
