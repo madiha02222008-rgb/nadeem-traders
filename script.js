@@ -616,16 +616,18 @@ function initBookingForm() {
     event.preventDefault();
 
     const formData = new FormData(bookingForm);
-    const booking = {
-      name: formData.get('name')?.toString().trim() || '',
-      phone: formData.get('phone')?.toString().trim() || '',
-      product: formData.get('product')?.toString().trim() || '',
-      quantity: formData.get('quantity')?.toString().trim() || '',
-      deliveryDate: formData.get('delivery')?.toString().trim() || '',
-      address: formData.get('address')?.toString().trim() || '',
-      details: formData.get('details')?.toString().trim() || '',
-      submissionDate: new Date().toLocaleString('en-IN')
-    };
+     const booking = {
+  name: formData.get('name')?.toString().trim() || '',
+  phone: formData.get('phone')?.toString().trim() || '',
+  email: formData.get('email')?.toString().trim() || '',
+  product: formData.get('product')?.toString().trim() || '',
+  quantity: formData.get('quantity')?.toString().trim() || '',
+  bookingDate: formData.get('bookingDate')?.toString().trim() || '',
+  deliveryDate: formData.get('deliveryDate')?.toString().trim() || '',
+  address: formData.get('address')?.toString().trim() || '',
+  details: formData.get('details')?.toString().trim() || '',
+  submissionDate: new Date().toLocaleString('en-IN')
+};
 
     const missingFields = ['name', 'phone', 'product', 'quantity', 'deliveryDate', 'address'].filter((key) => !booking[key]);
     if (missingFields.length) {
@@ -643,6 +645,8 @@ function initBookingForm() {
     const params = new URLSearchParams();
     params.append('Name', booking.name);
     params.append('Phone Number', booking.phone);
+    params.append('Email', booking.email);
+    params.append('Booking Date', booking.bookingDate);
     params.append('Product', booking.product);
     params.append('Quantity', booking.quantity);
     params.append('Delivery Date', booking.deliveryDate);
@@ -651,6 +655,8 @@ function initBookingForm() {
     params.append('Submission Date', booking.submissionDate);
     params.append('name', booking.name);
     params.append('phone', booking.phone);
+    params.append('email', booking.email);
+    params.append('bookingDate', booking.bookingDate);
     params.append('product', booking.product);
     params.append('quantity', booking.quantity);
     params.append('deliveryDate', booking.deliveryDate);

@@ -20,6 +20,7 @@
           <form class="quote-form" id="bookingForm">
             <input type="text" name="name" placeholder="Your Name" required />
             <input type="tel" name="phone" placeholder="Phone Number" required />
+              <input type="email" name="email" placeholder="Email Address" required />
             <select name="product" required>
               <option value="">Select Product</option>
               <option>Premium Steel Almirah</option>
@@ -34,7 +35,11 @@
               <option value="5 Units">5 Units</option>
               <option value="10+ Units">10+ Units</option>
             </select>
-            <input type="date" name="delivery" required />
+            <label>Booking Date</label>
+<input type="date" id="bookingDate" name="bookingDate" required readonly />
+
+<label>Preferred Delivery Date</label>
+<input type="date" id="deliveryDate" name="deliveryDate" required />
             <input type="text" name="address" placeholder="Delivery Address" required />
             <textarea name="details" rows="4" placeholder="Customization details, dimensions, and special requirements"></textarea>
             <button class="btn btn-primary" type="submit">Submit Booking</button>
